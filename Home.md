@@ -8,9 +8,6 @@ To use translation files, add them to `Documents/GHLanguage`
 - [ ] Components with the same full name cannot be annotated differently
 > Possible solution: check for the category of the component do differentiate<br>
 > Priority: Low
-- [ ] Translation file may or may not work with MacOS
-> Possible solution: need access to a Mac to check<br>
-> Priority: Medium
 - [ ] Annotating may take a while if annotating a pre-existing file with many componenets
 > Possible solution: needs more testing<br>
 > Priority: Medium
@@ -23,10 +20,13 @@ To use translation files, add them to `Documents/GHLanguage`
 - [ ] Annotations cannot be automatically removed if already there before first load of plugin
 > Possible solution: none/too complicated<br>
 > Priority: -
+- [ ] Some random crashs or weird behaviours
+> Possible solution: plugin currently being re-written to prevent infinite loops and contradicting statements<br>
+> Priority: WIP
 
 ## To-Do List
 - [ ] Automatic translation with API (ie: google translate) [unlikely to be implemented soon]
 - [ ] Execution optimizations
-- [ ] Easier translation selection (value list/right click menu)
-- [ ] MacOS compatibility
+- [x] Easier translation selection (value list/right click menu) - Version 0.3
+- [x] MacOS compatibility - Version 0.3
 - [x] Optimize indexing of translations - Version 0.2
