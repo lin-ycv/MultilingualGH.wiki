@@ -9,7 +9,7 @@ To use translation files, add them to `Documents/GHLanguage`
 > Possible solution: check for the category of the component do differentiate<br>
 > Priority: Low
 - [ ] Annotating may take a while if annotating a pre-existing file with many componenets
-> Possible solution: needs more testing<br>
+> Possible solution: pluging has to loop thru all the components to figure out what to annotate, have ideas on optimizations, but needs more testing<br>
 > Priority: Medium
 - [ ] Cannot turn off plugin while keeping annotations
 > Possible solution: need to implement option<br>
