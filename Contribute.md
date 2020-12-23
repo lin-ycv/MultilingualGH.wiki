@@ -1,4 +1,3 @@
-## Contribute
 I'm hoping the community can help do translations of different languages while I focus on the coding.<br>
 If you're interesting in doing translations, here's some guidelines:
 
