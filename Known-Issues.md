@@ -6,6 +6,6 @@
 > As a temporary fix, connect a boolean toggle to `E` and toggle off and on.<br>
 > Priority: Medium
 #### Translation file format is terrible
-> Considering other formating, but not some to be changed soon<br>
+> Considering other formating, but not something to be changed soon<br>
 > Priority: Low
 
