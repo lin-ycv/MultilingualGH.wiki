@@ -21,4 +21,4 @@ By default, the following list of components are excluded from annotations:
 - Boolean Toggle
 - Number Slider
 
-If you with to include additional exclusions, input the exact English full name of those components as a list into X input
+If you wish to include additional exclusions, input the exact English full name of those components as a list into X input
