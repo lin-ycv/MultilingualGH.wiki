@@ -8,7 +8,8 @@ To use translation files, add them to `Documents\GHLanguage` (Mac users: `~/GHLa
 
 ## Usage
 Simply drop the component into the canvas, by default it is enabled, so it'll annotate everything in English<br>
-To turn off/clear annotations, simply input `false` into `E` input, either using a panel or boolean toggle
+Version 0.5.0: toggle annotations by connecting a toggle to E, annotations enabled by default<br>
+Version 0.5.1: toggle annotations by double clicking MultilingualGh, annotations disabled by default 
 
 If translations files exists in `Documents\GHLanguage` folder, you should have additional language options in the right click menu<br>
 Additionally, there are 3 options in the right click menu:
