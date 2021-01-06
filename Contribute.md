@@ -16,7 +16,7 @@ If you're interesting in doing translations, please keep reading.
 - An equal sign `=` directly follows the English full name, without any spaces in between
 - The translation directly follows the equal sign `=`, without any spaces in between
 - The English full name is placed in brackets `( )` after the translation [Optional]
-- The last line in the file follows the format `\*Translator\*="Translator's Name"`
+- The last line in the file follows the format `*Translator*="Translator's Name"`
 - If you're revising a translation, add your name at the end of the last line, separated with comma `,`
 - Do not discredit other by removing their names from the last line
 - Do a pull request if you've done some translations; alternatively, send the translations to [me](https://github.com/v-xup6) thru email
