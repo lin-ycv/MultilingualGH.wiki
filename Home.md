@@ -2,7 +2,8 @@ Welcome to the MultilingualGH wiki!
 
 ## Installation
 Simply drag and drop the gha file into grasshopper to install the plugin.<br>
-To use translation files, add them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist
+To use translation files, add them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist<br>
+Save the translations files as pure text .txt file format, you can name the file name whatever you want.
 
 **Do NOT** store non-translation files in the `Documents\GHLanguage` folder, as there is no sanity check when reading files from this folder, it'll most likely cause problems
 
