@@ -10,8 +10,7 @@ If you're interesting in doing translations, please keep reading.
 - Save the translation as a .txt/.json file
 - Do a pull request if you've done some translations; alternatively, send the translations to [me](https://github.com/v-xup6) thru email
 #### JSON translation files (for versions 0.6.0 and after):
-> For Component translations:<br>
-> <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/jsonFormat.png" width="30%" height="30%"><br>
+> <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/jsonFormat.png" width="60%" height="60%"><br>
 - Take a look at my [Traditional Chinese translation](../blob/main/Languages/ChineseTraditional.json)
 - File starts and ends with square brackets `[ ]`
 - Each component info is stored in brackets `{ }`
