@@ -13,7 +13,7 @@ If you're interesting in doing translations, please keep reading.
 > <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/jsonFormat.png" width="60%" height="60%"><br>
 - Take a look at my [Traditional Chinese translation](../blob/main/Languages/ChineseTraditional.json)
 - File starts and ends with square brackets `[ ]`
-- Each component info is stored in brackets `{ }`
+- Each component info is stored in curly brackets `{ }`
 - Each component have 2 necessary and 1 optional info, each starts with a label(as below) followed by a colon `:` and its value stored in double quotes `" "`:
    - name: **EXACT** English full name of the component
    - translation: translation/description of component, *followed by an optional english full name in brackets `( )`*
