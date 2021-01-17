@@ -5,6 +5,7 @@ If you're interesting in doing translations, please keep reading.
 ## Translation Guidelines:
 - Check [here](https://docs.google.com/spreadsheets/d/1wGDUrHomyrXHswrU2jI4gCYW5AOpYbKNwGzKEkkaHOQ/edit?usp=sharing) for status of translations to different languages, and record yourself on the list once you've started translating
 - If someone is already working on a language, it is advised that you work on another language or collaborate with that translator;<br>however, if you wish to do your own translations, it is still welcomed
+- If the translation and english is the same, atthe translator's discretion, that component may be removed from the translation file, since the plugin defaults to english when there's no translation
 - If you're revising a translation, add your name behind the previous translator, separated with comma `,`
 - Do not discredit other by removing their names
 - Save the translation as a .txt/.json file
