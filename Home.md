@@ -15,7 +15,7 @@ Version 0.5.1: toggle annotations by double clicking Multilingual GH, annotation
 If translations files exists in `Documents\GHLanguage` folder, you should have additional language options in the right click menu<br>
 Additionally, there are 3 options in the right click menu:
 - [x] Use default exclusions - enabled by default, excludes a predetermined selection of components from annotation, see below for the full list
-- [ ] Renew on new language - disabled by default, when a new language is selected, the new language will also affect previous annotations instead of only future annotations.
+- [x] Renew on new language - enable by default (since 0.7.0), when a new language is selected, the new language will also affect previous annotations instead of only future annotations.
 - [ ] Keep annotations - disabled by default, when enabled, annotations will not be cleared when you toggle or delete Multilingual GH
 
 By default, the following list of components are excluded from annotations:
