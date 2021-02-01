@@ -57,4 +57,5 @@ By default, when you disable MGH, the annotations are cleared. If you wish to di
 
 ## Translation Languages
 If translations files exists in `Documents\GHLanguage` folder, you should have additional language options in settings menu below all other settings<br>
-When a new language is selected, annotations will change accordingly.
+When a new language is selected, annotations will change accordingly.<br>
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
