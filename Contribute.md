@@ -40,6 +40,6 @@ If you're interesting in doing translations, please keep reading.
 ## Extra Tips/Recommendations
 - As there are hundreds of components in grasshopper, it'll take a while to translate them all, do not feel obligated to translate every single one
 - My Traditional Chinese translation file does not cover all the vanilla components, if you wish to add additional components (vanilla/other plugins), feel free to do so
-- You can start from the [Pure Text Blank Template](../blob/main/Languages/BlankTemplate)
+- You can start from the [Pure Text Blank Template](../blob/main/Languages/0TextTemplate) OR [JSON Blank Template](../blob/main/Languages/0JsonTemplate)
 - A pure text translation file can be converted to JSON by using the [translators tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1)
 - Depending on your speed of translation, it's recommended that you upload you progress every 100 components or so, this will give the community a chance to review your translations in case of typos and such. This also creates visible activity and keeps the momentum going
