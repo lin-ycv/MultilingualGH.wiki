@@ -8,6 +8,7 @@ Save the translations files as pure text .txt file format, you can name the file
 **Do NOT** store non-translation files in the `Documents\GHLanguage` folder, as there is no sanity check when reading files from this folder, it'll most likely cause problems
 
 ## Usage
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGH.png)
 There are two ways to access MultilingualGH, using a component or the menu at the top of grasshopper window:
 * The component is in the drop down menu of Params/Util (keyword search: MGH)
     * Right click on the component to configure the settings
@@ -16,10 +17,12 @@ There are two ways to access MultilingualGH, using a component or the menu at th
 * The menu is at the top of the grasshopper window
     * The menu options are basically the same as the component right click menu.
     * Menu settings are instance based, the next time you open the document, menu settings will default
+    * Menu is disabled when component is in use
 
 **Any setting changes while MGH is not enabled will be queued for when it's enabled again*
 
 ## Annotation Methods
+<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmethod.png" width="60%" height="60%"><br>
 There are two methods of annotation, Bubble and Text:
 * Bubble method
     * is persistent, will save and load with the document
@@ -37,9 +40,10 @@ By default, the following list of components are excluded from annotations:
 - Button
 - Boolean Toggle
 - Number Slider
-- Sketch (always excluded regardless of option setting)
+- Sketch (always excluded regardless of settings)
 
 ## Custom Exclusions
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHuserExclusion.png)
 If you wish to include additional exclusions:
 * Component: input the exact English full name of those components as a list into `X` input
 * Menu: input exact English full name of those components into the `Define Exclusions` dialog and press `OK` to save them
