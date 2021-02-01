@@ -8,16 +8,27 @@ Save the translations files as pure text .txt file format, you can name the file
 **Do NOT** store non-translation files in the `Documents\GHLanguage` folder, as there is no sanity check when reading files from this folder, it'll most likely cause problems
 
 ## Usage
-Simply drop the component into the canvas, by default it is enabled, so it'll annotate everything in English<br>
-Version 0.5.0: toggle annotations by connecting a toggle to E, annotations enabled by default<br>
-Version 0.5.1: toggle annotations by double clicking Multilingual GH, annotations disabled by default 
+There are two ways to access MultilingualGH, using a component or the menu at the top of grasshopper window:
+* The component is in the drop down menu of Params/Util (keyword search: MGH)
+    * Right click on the component to configure the settings
+    * Once configured, double click the component to enable/disable it
+    * Component settings are persistent, and will be the same the next time you open the document
+* The menu is at the top of the grasshopper window
+    * The menu options are basically the same as the component right click menu.
+    * Menu settings are instance based, the next time you open the document, menu settings will default
 
-If translations files exists in `Documents\GHLanguage` folder, you should have additional language options in the right click menu<br>
-Additionally, there are 3 options in the right click menu:
-- [x] Use default exclusions - enabled by default, excludes a predetermined selection of components from annotation, see below for the full list
-- [x] Renew on new language - enable by default (since 0.7.0), when a new language is selected, the new language will also affect previous annotations instead of only future annotations.
-- [ ] Keep annotations - disabled by default, when enabled, annotations will not be cleared when you toggle or delete Multilingual GH
+**Any setting changes while MGH is not enabled will be queued for when it's enabled again*
 
+## Annotation Methods
+There are two methods of annotation, Bubble and Text:
+* Bubble method
+    * is persistent, will save and load with the document
+    * is a grasshopper group, therefore annotations can be edited if needed
+* Text method
+    * is instance based, will *NOT* save and load with the document
+    * is a rendering override, cannot be edited, only visible
+
+## Default Exclusions
 By default, the following list of components are excluded from annotations:
 - Multilingual GH
 - Scribble
@@ -28,4 +39,18 @@ By default, the following list of components are excluded from annotations:
 - Number Slider
 - Sketch (always excluded regardless of option setting)
 
-If you wish to include additional exclusions, input the exact English full name of those components as a list into `X` input
+## Custom Exclusions
+If you wish to include additional exclusions:
+* Component: input the exact English full name of those components as a list into `X` input
+* Menu: input exact English full name of those components into the `Define Exclusions` dialog and press `OK` to save them
+
+each exclusion is one line in the input<br>
+**If there are components that share the same full name, but you only want to exclude one of them (ie: `Circle`), you can specify which one by adding the category right after the name (ex: `CircleParams`)*
+
+## Keep Annotation
+By default, when you disable MGH, the annotations are cleared. If you wish to disable MGH but keep the previously annotated annotations, enabled this option.<br>
+**Due to how `Text Label` methods works, `Keep Annotation` option is disabled when in `Text Label` method*
+
+## Translation Languages
+If translations files exists in `Documents\GHLanguage` folder, you should have additional language options in settings menu below all other settings<br>
+When a new language is selected, annotations will change accordingly.
