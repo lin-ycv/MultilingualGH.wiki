@@ -2,11 +2,20 @@ Welcome to the MultilingualGH wiki!
 
 ## Installation
 Simply drag and drop the gha file into grasshopper to install the plugin.<br>
-To use translation files, add them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist<br>
-For plugin specific translation files, add them to `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), create this folder if it does not exist<br>
-Save the translations files as pure text .txt file format, you can name the file name whatever you want.
+For translation files you'll find 2 types:
+- General Translation
+    - These are for the native vanilla grasshopper components
+    - Their file names are usually the language they're translating to
+    - Save them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist<br>
+- Plugin Specific Translation
+    - These are for components of plugins that you've downloaded
+    - Their file names are usually plugin_language
+    - Save them to `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), create this folder if it does not exist<br>
 
-**Do NOT** store non-translation files in the `Documents\GHLanguage` folder, as there is no sanity check when reading files from this folder, it'll most likely cause problems<br>
+Save the translations files as pure text .txt file format, you can name the file name whatever you want, the file name will be displayed in the plugin option menu.<br>
+You can find translation files [here](https://github.com/v-xup6/MultilingualGH/tree/main/Languages)
+
+**Do NOT** store non-translation files in the `Documents\GHLanguage` and `Documents\GHLanguage\Extras` folder, as there is no sanity check when reading files from this folder, it'll most likely cause problems<br>
 **It is recommended to use JSON format translations files, as these file types offer more versatility*
 
 ## Usage
@@ -66,6 +75,7 @@ If translations files exists in `Documents\GHLanguage` folder, you should have a
 When a new language is selected, annotations will change accordingly.
 
 The section below the languages will appear if you have translations files in `Documents\GHLanguage\Extras` folder. <br>
-These are plugin specific translations, and you can have multiple options from this section selected.
+These are plugin specific translations, and you can have multiple options from this section selected.<br>
+These options are only available if you have selected a non-English translation.
 
 ![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
