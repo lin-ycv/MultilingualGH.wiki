@@ -37,9 +37,19 @@ If you're interesting in doing translations, please keep reading.
 - The English full name is placed in brackets `( )` after the translation [Optional]
 - The last line in the file follows the format `*Translator*="Translator's Name"`
 
+## Plugin Specific Translations
+Plugin translations follows the same guidelines as above with a few extras:
+- Each translation file is one plugin
+- File name is recommended format: (plugin name)_(translation language)
+- Do **NOT** include category in translation data, as it's already in the filename
+- An example [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/Extras/Robots_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.json) (translation for Robots plugin)
+
 ## Extra Tips/Recommendations
 - As there are hundreds of components in grasshopper, it'll take a while to translate them all, do not feel obligated to translate every single one
-- My Traditional Chinese translation file does not cover all the vanilla components, if you wish to add additional components (vanilla/other plugins), feel free to do so
+- My Traditional Chinese translation file does not cover all the vanilla components, if you wish to add additional components, feel free to do so
+    - But do not mix vanilla components and downloaded plugin components in the same file
 - You can start from the [Pure Text Blank Template](../blob/main/Languages/0TextTemplate) OR [JSON Blank Template](../blob/main/Languages/0JsonTemplate)
-- A pure text translation file can be converted to JSON by using the [translators tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1)
+    - Alternatively you can create a JSON template using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/ULKAzlYUYsk)
+- A pure text translation file can be converted to JSON by using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/kVIZdUmtzgA)
+- With JSON format files, your translation can be multiline, as seen in my [Robots plugin translation](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/Extras/Robots_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.json)
 - Depending on your speed of translation, it's recommended that you upload you progress every 100 components or so, this will give the community a chance to review your translations in case of typos and such. This also creates visible activity and keeps the momentum going
