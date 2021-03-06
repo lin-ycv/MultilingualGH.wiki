@@ -37,12 +37,44 @@ If you're interesting in doing translations, please keep reading.
 - The English full name is placed in brackets `( )` after the translation [Optional]
 - The last line in the file follows the format `*Translator*="Translator's Name"`
 
+## General Translations
+Follows the guidelines as above.
+- These are for the native vanilla grasshopper components
+- File name can be whatever you want (normally the language you're translating to), the exact wording will show in the language options
+
 ## Plugin Specific Translations
 Plugin translations follows the same guidelines as above with a few extras:
 - Each translation file is one plugin
-- File name is recommended format: (plugin name)_(translation language)
+- File name **MUST** start with the `plugin name` (as displayed on the GH tab) followed by underscore `_`, you're free to name it whatever after the underscore `_` (normally the language you're translating to)
+    - For example: `Weaverbird` shows up as `Wb` in GH tabs, so an example of the file name would be `Wb_Japanese` for translations to Japanese
 - Do **NOT** include category in translation data, as it's already in the filename
 - An example [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/Extras/Robots_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.json) (translation for Robots plugin)
+
+## MGH UI Translations (UILang)
+Translation for the UI of the plugin, tooltips, message...etc
+- File name **MUST** start with `UILang_`, you can name it whatever afterwards (normally the language you're translating to)
+    - For example: `UILang_Japanese` for translations to Japanese
+- There are 16 translate-able UI elements: 
+    - `Version` - followed by numbers to indicate the version of the plugin
+    - `Disabled` - shown underneath the MGH component when not enabled
+    - `TranslationBy` - used where credits are shown, shown before translator names
+    - `CompDes` - Description of the MGH component
+    - `CompIn` - Name of the input of MGH component
+    - `CompInDes` - Description of the input of MGH component
+    - `UseTextLabel` - shown as the "Use Text Label" toggle text in the right click menu of MGH component
+    - `UseDefaultExclusions` - shown as the text of "Use Default Exclusions" toggle
+    - `CustomExclusions` - shown as the text of "Custom Exclusions" toggle in the toolbar menu
+    - `KeepAnnotations` - shown as the text of "Keep Annotations" toggle
+    - `SaveAsDefault` - shown as the text of "Save As Default" option in the toolbar menu
+    - `SaveDeTooltip` - shown as tooltip of "Save As Default" option in the toolbar menu
+    - `TooMany` - shown in a message box when user tries to use more than one MGH component
+    - `MenuDisabled` - shown as tooltip on the toolbar menu option when MGH component in use
+    - `NoDoc` - shown as tooltip on the toolbar menu option when no GH document is open
+    - `ClickEnable` - shown as tooltip on the enable toggle in the toolbar menu
+- Example can be found [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/UILang_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.txt)
+
+Image for reference:<br>
+<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png" width="50%" height="50%"/>
 
 ## Extra Tips/Recommendations
 - As there are hundreds of components in grasshopper, it'll take a while to translate them all, do not feel obligated to translate every single one
