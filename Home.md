@@ -41,7 +41,7 @@ There are two ways to access MultilingualGH, using a component or the menu at th
     * Menu is disabled when component is in use
     * If you want current settings as the default MGH settings for the future, click `Save As Default`
 
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu120.png)
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
 
 **Any setting changes while MGH is not enabled will be queued for when it's enabled again*<br>
 **If you don't see MultilingualGH in the menu and the MGH component is red, chances are you have a non-translation/incorrectly-formatted file in the `Documents\GHLanguage` or `Documents\GHLanguage\Extras`folder*
@@ -92,4 +92,4 @@ The section below the languages will appear if you have translations files in `D
 These are plugin specific translations, and you can have multiple options from this section selected.<br>
 These options are only available if you have selected a non-English translation.
 
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu120.png)
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
