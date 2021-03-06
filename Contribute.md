@@ -85,3 +85,4 @@ Image for reference:<br>
 - A pure text translation file can be converted to JSON by using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/kVIZdUmtzgA)
 - With JSON format files, your translation can be multiline, as seen in my [Robots plugin translation](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/Extras/Robots_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.json)
 - Depending on your speed of translation, it's recommended that you upload you progress every 100 components or so, this will give the community a chance to review your translations in case of typos and such. This also creates visible activity and keeps the momentum going
+- You can use [this file](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/0.AllComponents.gh) to check your translations for vanilla components 
