@@ -1,21 +1,31 @@
 Welcome to the MultilingualGH wiki!
 
 ## Installation
-Simply drag and drop the gha file into grasshopper to install the plugin.<br>
-For translation files you'll find 2 types:
+Installation through the `PackageManager` is the recommended method.<br>
+In Rhino, use the command `_PackageManager` (RH6: `_TestPackageManager`) to open PackageManager.<br>
+(Alternatively, download from GitHub and simply drag and drop the gha file into grasshopper to install the plugin).
+
+By default, the plugin does not come with any translations, so it'll only annotate in English.<br>
+For translation files you'll find 3 types:
 - General Translation
     - These are for the native vanilla grasshopper components
     - Their file names are usually the language they're translating to
     - Save them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist<br>
 - Plugin Specific Translation
     - These are for components of plugins that you've downloaded
-    - Their file names are usually plugin_language
+    - Their file names follow the format _plugin_language_
     - Save them to `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), create this folder if it does not exist<br>
+- MGH UI Translation
+    - These are for translating the menu and tooltips of MultilingualGH
+    - Their file names follow the format _UILang_language_
+    - Save them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist<br>
 
-Save the translations files as pure text .txt file format, you can name the file name whatever you want, the file name will be displayed in the plugin option menu.<br>
+Save the translations files as pure text (.txt) or JSON (.json) file format, you can rename the file names, **BUT** plugin specific translations have to start with the *plugin name* (as displayed in GH tabs), and MGH UI translations have to start with *UILang*.<br>
+The plugin will only read one UI translation file, if you have multiple it'll read the first one it finds; without UI Translation file the plugin will default to English.<br>
 You can find translation files [here](https://github.com/v-xup6/MultilingualGH/tree/main/Languages)
 
 **Do NOT** store non-translation files in the `Documents\GHLanguage` and `Documents\GHLanguage\Extras` folder, as there is no sanity check when reading files from this folder, it'll most likely cause problems<br>
+Translation files are read at startup of GH, if you add translation file while GH is open, you'll have to restart Rhino to see the new translation option.<br>
 **It is recommended to use JSON format translations files, as these file types offer more versatility*
 
 ## Usage
@@ -31,7 +41,7 @@ There are two ways to access MultilingualGH, using a component or the menu at th
     * Menu is disabled when component is in use
     * If you want current settings as the default MGH settings for the future, click `Save As Default`
 
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu120.png)
 
 **Any setting changes while MGH is not enabled will be queued for when it's enabled again*<br>
 **If you don't see MultilingualGH in the menu and the MGH component is red, chances are you have a non-translation/incorrectly-formatted file in the `Documents\GHLanguage` or `Documents\GHLanguage\Extras`folder*
@@ -45,6 +55,10 @@ There are two methods of annotation, Bubble and Text:
 * Text label
     * is instance based, will *NOT* save and load with the document
     * is a rendering override, cannot be edited, only visible
+
+## Text Size
+When Text Label method is select, you can input a number into the text size field to adjust the size of the text<br>
+*This field will not appear in the component menu if Text Label method is not selected*
 
 ## Default Exclusions
 By default, the following list of components are excluded from annotations:
@@ -78,4 +92,4 @@ The section below the languages will appear if you have translations files in `D
 These are plugin specific translations, and you can have multiple options from this section selected.<br>
 These options are only available if you have selected a non-English translation.
 
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu120.png)
