@@ -67,13 +67,13 @@ Translation for the UI of the plugin, tooltips, message...etc
     - `NoNickname` - shown as the text of "Show Full Names"
     - `NicknamePreferred` - shown as the text of "Prefer Nicknames"
     - `NicknameOnly` - shown as the text of "Only Custom Nicknames"
+    - `ShowEnglish` - shown as the text of "Show English with Translation"
     - `SaveAsDefault` - shown as the text of "Save As Default" option in the toolbar menu
     - `SaveDeTooltip` - shown as tooltip of "Save As Default" option in the toolbar menu
     - `TooMany` - shown in a message box when user tries to use more than one MGH component
     - `MenuDisabled` - shown as tooltip on the toolbar menu option when MGH component in use
     - `NoDoc` - shown as tooltip on the toolbar menu option when no GH document is open
     - `ClickEnable` - shown as tooltip on the enable toggle in the toolbar menu
-    - `SaveDeTooltip` - shown as tooltip on the "Save As Default" in the toolbar menu
 - Example can be found [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/UILang_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.txt)
 
 Image for reference:<br>
