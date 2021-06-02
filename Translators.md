@@ -12,7 +12,7 @@ If you're interesting in doing translations, please keep reading.
 - Do a pull request if you've done some translations; alternatively, send the translations to [me](https://github.com/v-xup6) thru email
 #### JSON translation files (for versions 0.6.0 and after):
 > <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/jsonFormat.png" width="70%" height="70%"><br>
-- Take a look at my [Traditional Chinese translation](../blob/main/Languages/ChineseTraditional.json)
+- Take a look at my [Traditional Chinese translation](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.json)
 - File starts and ends with square brackets `[ ]`
 - Each component info is stored in curly brackets `{ }`
 - Each component have 2 necessary and 1 optional info, each starts with a label(as below) followed by a colon `:` and its value stored in double quotes `" "`:
@@ -29,7 +29,7 @@ If you're interesting in doing translations, please keep reading.
 > <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/translateFormat.png" width="30%" height="30%"><br>
 > Last line in translation file:<br>
 > <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/creditFormat.png?raw=true" width="55%" height="55%">
-- Take a look at my [Traditional Chinese translation](../blob/main/Languages/ChineseTraditional.txt)
+- Take a look at my [Traditional Chinese translation](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.txt)
 - Each line is one component translation
 - Each line starts with the **EXACT** English full name of the component
 - An equal sign `=` directly follows the English full name, without any spaces in between
