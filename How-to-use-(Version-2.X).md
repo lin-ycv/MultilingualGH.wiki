@@ -78,7 +78,7 @@ Simply click on the language you prefer to change the annotation language.
 Create the `GHLanguage` folder then launch both this Wiki and the folder.<br>
 **You'll only see this option if there are no JSON files in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`)*
 
-## Additional Translations
+## Plugin Specific Translations
 If there are JSON files in the folder `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), you'll see additional options in the menu.<br>
 Simply toggle all the ones needed.<br>
 **These translations will ONLY take effect if the translation language is not set to English*
