@@ -50,6 +50,7 @@ Plugin translations follows the same guidelines as above with a few extras:
 
 ## MGH UI Translations (UILang)
 Translation for the UI of the plugin, tooltips, message...etc
+- These are for Version 2.X onwards, for Version 1.X, scroll to the bottom
 - File name **MUST** start with `UILang_`, you can name it whatever afterwards (normally the language you're translating to)
     - For example: `UILang_Japanese` for translations to Japanese
 - There are 20 translate-able UI elements: 
@@ -74,8 +75,8 @@ Translation for the UI of the plugin, tooltips, message...etc
     - `DCustomNick` - Label for "Custom w/ Nickname" option
     - `Missing` - Dialog message displayed when a missing/invalid JSON file is selected.
 - Example can be found [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/UILang_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.json)
-
-
+Image for reference:<br>
+<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGHv2.jpg" width="50%" height="50%"/>
 
 ## Extra Tips/Recommendations
 - As there are hundreds of components in grasshopper, it'll take a while to translate them all, do not feel obligated to translate every single one
@@ -86,8 +87,9 @@ Translation for the UI of the plugin, tooltips, message...etc
 - A pure text translation file can be converted to JSON by using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/kVIZdUmtzgA)
 - Depending on your speed of translation, it's recommended that you upload you progress every 100 components or so, this will give the community a chance to review your translations in case of typos and such. This also creates visible activity and keeps the momentum going
 - You can use [this file](https://github.com/v-xup6/MultilingualGH/blob/main/Docs/0.AllComponents.gh) to check your translations for RH7 vanilla components 
-Image for reference:<br>
-<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGHv2.jpg" width="50%" height="50%"/>
+
+
+
 
 # For Older Version (1.X)
 ## MGH UI Translations (UILang)
