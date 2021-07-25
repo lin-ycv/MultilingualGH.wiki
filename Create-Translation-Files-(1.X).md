@@ -1,4 +1,6 @@
 # For Older Version (1.X)
+If the language you want does not exist [here](https://github.com/v-xup6/MultilingualGH/tree/main/Languages), you can create your own.<br>
+Below are instructions and guidelines on how to create these files.
 ## Translation Guidelines:
 - Check [here](https://docs.google.com/spreadsheets/d/1wGDUrHomyrXHswrU2jI4gCYW5AOpYbKNwGzKEkkaHOQ/edit?usp=sharing) for status of translations to different languages, and record yourself on the list once you've started translating
 - If someone is already working on a language, it is advised that you work on another language or collaborate with that translator;<br>however, if you wish to do your own translations, it is still welcomed
