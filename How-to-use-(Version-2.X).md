@@ -65,7 +65,7 @@ Each exclusion is one line in the input<br>
 **If there are components that share the same full name, but you only want to exclude one of them (ie: `Circle`), you can specify which one by adding the category right after the name (ex: `CircleParams`)*
 
 ## Show English Below
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/ShowEng.jpg)<br>
+<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/ShowEng.jpg" width="60%" height="60%"><br>
 Will show the English name in addition to the translation.<br>
 Can be affected by `Name Display Type` settings.<br>
 **You'll only see this option if the `Annotation Language` is NOT English*
