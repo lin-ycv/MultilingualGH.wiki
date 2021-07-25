@@ -1,4 +1,3 @@
-# For Older Version (1.X)
 If the language you want does not exist [here](https://github.com/v-xup6/MultilingualGH/tree/main/Languages), you can create your own.<br>
 Below are instructions and guidelines on how to create these files.
 ## Translation Guidelines:
@@ -28,6 +27,7 @@ Below are instructions and guidelines on how to create these files.
 > <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/translateFormat.png" width="30%" height="30%"><br>
 > Last line in translation file:<br>
 > <img src="https://github.com/v-xup6/MultilingualGH/blob/main/Docs/creditFormat.png?raw=true" width="55%" height="55%">
+- **This file type does NOT work with Version 2.X and onwards**
 - Take a look at my [Traditional Chinese translation](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.txt)
 - Each line is one component translation
 - Each line starts with the **EXACT** English full name of the component
@@ -53,6 +53,48 @@ Translation for the UI of the plugin, tooltips, message...etc
 - File name **MUST** start with `UILang_`, you can name it whatever afterwards (normally the language you're translating to)
     - For example: `UILang_Japanese` for translations to Japanese
 - There are 20 translate-able UI elements: 
+    - `Version` - Followed by numbers to indicate the version of the plugin
+    - `TipEnable` - Tooltip of "Version" option, indicating its function when clicked
+    - `LanguageUI` - Menu name for "UI Language"
+    - `Methods` - Menu name for "Display Method"
+    - `MBubble` - Label for "Bubble Annotation" option
+    - `MText` - Label for "Text Annotation" option
+    - `TextSize` - Menu name for "Text Size"
+    - `ReAnnotate` - Label for "Refresh Annotation" option
+    - `Save` - Label for "Save As Default" option
+    - `Reload` - Label for "Reload Files" option
+    - `ExcludeDefault` - Label for "Default Exclusions" option
+    - `ExcludeUser` - Label for "Custom Exclusions" option
+    - `ShowEng` - Label for "Show English Below" option
+    - `DisplayName` - Menu name for "Display Name Type"
+    - `DFull` - Label for "Full Name" option
+    - `DNick` - Label for "Nickname" option
+    - `DCustom` - Label for "Custom Name" option
+    - `DCustomFull` - Label for "Custom w/ Full Name" option
+    - `DCustomNick` - Label for "Custom w/ Nickname" option
+    - `Missing` - Dialog message displayed when a missing/invalid JSON file is selected.
+- Example can be found [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/UILang_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.json)
+
+
+
+## Extra Tips/Recommendations
+- As there are hundreds of components in grasshopper, it'll take a while to translate them all, do not feel obligated to translate every single one
+- My Traditional Chinese translation file does not cover all the vanilla components, if you wish to add additional components, feel free to do so
+    - But do not mix vanilla components and downloaded plugin components in the same file
+- You can start from the [Pure Text Blank Template](../blob/main/Docs/0TextTemplate) OR [JSON Blank Template](../blob/main/Docs/0JsonTemplate)
+    - Alternatively you can create a JSON template using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/ULKAzlYUYsk)
+- A pure text translation file can be converted to JSON by using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/kVIZdUmtzgA)
+- Depending on your speed of translation, it's recommended that you upload you progress every 100 components or so, this will give the community a chance to review your translations in case of typos and such. This also creates visible activity and keeps the momentum going
+- You can use [this file](https://github.com/v-xup6/MultilingualGH/blob/main/Docs/0.AllComponents.gh) to check your translations for RH7 vanilla components 
+Image for reference:<br>
+<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGHv2.jpg" width="50%" height="50%"/>
+
+# For Older Version (1.X)
+## MGH UI Translations (UILang)
+Translation for the UI of the plugin, tooltips, message...etc
+- File name **MUST** start with `UILang_`, you can name it whatever afterwards (normally the language you're translating to)
+    - For example: `UILang_Japanese` for translations to Japanese
+- There are 20 translate-able UI elements: 
     - `Version` - followed by numbers to indicate the version of the plugin
     - `Disabled` - shown underneath the MGH component when not enabled
     - `TranslationBy` - used where credits are shown, shown before translator names
@@ -73,17 +115,6 @@ Translation for the UI of the plugin, tooltips, message...etc
     - `MenuDisabled` - shown as tooltip on the toolbar menu option when MGH component in use
     - `NoDoc` - shown as tooltip on the toolbar menu option when no GH document is open
     - `ClickEnable` - shown as tooltip on the enable toggle in the toolbar menu
-- Example can be found [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/UILang_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.txt)
-
+- Example can be found [here](https://github.com/v-xup6/MultilingualGH/blob/main/Languages/UILang_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87.txt)<br>
 Image for reference:<br>
 <img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png" width="50%" height="50%"/>
-
-## Extra Tips/Recommendations
-- As there are hundreds of components in grasshopper, it'll take a while to translate them all, do not feel obligated to translate every single one
-- My Traditional Chinese translation file does not cover all the vanilla components, if you wish to add additional components, feel free to do so
-    - But do not mix vanilla components and downloaded plugin components in the same file
-- You can start from the [Pure Text Blank Template](../blob/main/Docs/0TextTemplate) OR [JSON Blank Template](../blob/main/Docs/0JsonTemplate)
-    - Alternatively you can create a JSON template using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/ULKAzlYUYsk)
-- A pure text translation file can be converted to JSON by using the [Translators Tools](https://github.com/v-xup6/MultilingualGH/releases/tag/debug1), as seen in [this demo here](https://youtu.be/kVIZdUmtzgA)
-- Depending on your speed of translation, it's recommended that you upload you progress every 100 components or so, this will give the community a chance to review your translations in case of typos and such. This also creates visible activity and keeps the momentum going
-- You can use [this file](https://github.com/v-xup6/MultilingualGH/blob/main/Docs/0.AllComponents.gh) to check your translations for RH7 vanilla components 
