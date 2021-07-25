@@ -17,7 +17,7 @@ There are 3 types of translation files:
     - Save them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist<br>
 - [Plugin Specific Translation](https://github.com/v-xup6/MultilingualGH/tree/main/Languages/Extras)
     - These are for components of plugins that you've downloaded
-    - Their file names follow the format _`plugiName_language`_ (ie: wb_繁體中文)
+    - Their file names follow the format _`pluginName_language`_ (ie: wb_繁體中文)
     - Save them to `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), create this folder if it does not exist<br>
 - [MGH UI Translation](https://github.com/v-xup6/MultilingualGH/tree/main/Languages)
     - These are for translating the menu and tooltips of MultilingualGH
