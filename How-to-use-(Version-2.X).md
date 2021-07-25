@@ -19,11 +19,11 @@ There are two methods of annotation, Bubble and Text:
 
 ## Text Size
 Input a number to adjust the size of the text<br>
-*This option will appear only if `Text Annotation` method is selected*
+**This option will appear only if `Text Annotation` method is selected*
 
 ## Refresh Annotations
 Manually refresh all annotations if needed<br>
-*This option will appear only if `Bubble Annotation` method is selected*
+**This option will appear only if `Bubble Annotation` method is selected*
 
 ## Save As Default
 Saves the current settings as the default<br>
@@ -60,10 +60,15 @@ By default, the following list of components are excluded from annotations:
 
 ## Custom Exclusions
 ![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/CustomExclusion.jpg)<br>
-If you wish to include additional exclusions, input exact English full name of those components into the `Define Exclusions` dialog and close the dialog to save them
-
-each exclusion is one line in the input<br>
+If you wish to include additional exclusions, input exact English full name of those components into the `Define Exclusions` dialog and close the dialog to save them<br>
+Each exclusion is one line in the input<br>
 **If there are components that share the same full name, but you only want to exclude one of them (ie: `Circle`), you can specify which one by adding the category right after the name (ex: `CircleParams`)*
+
+## Show English Below
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/ShowEng.jpg)<br>
+Will show the English name in addition to the translation.<br>
+Can be affected by `Name Display Type` settings.<br>
+**You'll only see this option if the `Annotation Language` is NOT English*
 
 ## Annotation Language
 If there are JSON files that doesn't start with `UILang_` in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`), you'll see options in the drop down menu.<br>
@@ -71,9 +76,9 @@ Simply click on the language you prefer to change the annotation language.
 
 ## Help...
 Create the `GHLanguage` folder then launch both this Wiki and the folder.<br>
-*You'll only see this option if there are no JSON files in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`)*
+**You'll only see this option if there are no JSON files in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`)*
 
 ## Additional Translations
-If there are JSON files in the folder `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), you'll additional options in the menu.<br>
-Simply toggle all the ones needed.
-*These translations will ONLY take effect if the translation language is not set to English*
+If there are JSON files in the folder `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), you'll see additional options in the menu.<br>
+Simply toggle all the ones needed.<br>
+**These translations will ONLY take effect if the translation language is not set to English*
