@@ -1,7 +1,4 @@
-I'm hoping the community can help do translations of different languages to increase the usefulness of this plugin.<br>
-As this is a side project I'm doing on my own, any contribution is and will be highly appreciated.<br>
-If you're interesting in doing translations, please keep reading.
-
+# For Older Version (1.X)
 ## Translation Guidelines:
 - Check [here](https://docs.google.com/spreadsheets/d/1wGDUrHomyrXHswrU2jI4gCYW5AOpYbKNwGzKEkkaHOQ/edit?usp=sharing) for status of translations to different languages, and record yourself on the list once you've started translating
 - If someone is already working on a language, it is advised that you work on another language or collaborate with that translator;<br>however, if you wish to do your own translations, it is still welcomed
