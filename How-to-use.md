@@ -1,48 +1,55 @@
-# Version 2.X (WIP)
 ## Usage
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGHv2.jpg)<br>
 MultilingualGH is accessed using the menu bar at the top of the Grasshopper window, click the version number to toggle the plugin on/off.<br>
-_Displayed below are default settings, some options will appear/disappear dynamically depending on your settings._
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGHv2.jpg)
+_Some options will appear/disappear dynamically depending on your settings._
 
 ## UI Language
-If you have valid 
+If there are JSON files starting with `UILang_` in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`), you'll see options in the drop down menu.<br>
+Simply click on the language you prefer to change the language of the MGH UI.
 
-# Older Version (1.X)
-## Usage
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGH.png)
-There are two ways to access MultilingualGH, using a component or the menu at the top of grasshopper window:
-* The component is in the drop down menu of Params/Util (keyword search: MGH)
-    * Right click on the component to configure the settings
-    * Once configured, double click the component to enable/disable it
-    * Component settings are persistent, and will be the same the next time you open the document
-* The menu is at the top of the grasshopper window
-    * The menu options are basically the same as the component right click menu.
-    * Menu settings are instance based, the next time you open the document, menu settings will default
-    * Menu is disabled when component is in use
-    * If you want current settings as the default MGH settings for the future, click `Save As Default`
-
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
-
-**Any setting changes while MGH is not enabled will be queued for when it's enabled again*<br>
-**If you don't see MultilingualGH in the menu and the MGH component is red, chances are you have a non-translation/incorrectly-formatted file in the `Documents\GHLanguage` or `Documents\GHLanguage\Extras`folder*
-
-## Annotation Methods
+## Display Method
 <img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmethod.png" width="60%" height="60%"><br>
 There are two methods of annotation, Bubble and Text:
-* Bubble label
+* Bubble Annotation (left)
     * is persistent, will save and load with the document
     * is a grasshopper group, therefore annotations can be edited if needed
-* Text label
-    * is instance based, will *NOT* save and load with the document
+* Text Annotation (right)
+    * will *NOT* save and load with the document
     * is a rendering override, cannot be edited, only visible
 
 ## Text Size
-When Text Label method is select, you can input a number into the text size field to adjust the size of the text<br>
-*This field will not appear in the component menu if Text Label method is not selected*
+Input a number to adjust the size of the text<br>
+*This option will appear only if `Text Annotation` method is selected*
+
+## Refresh Annotations
+Manually refresh all annotations if needed<br>
+*This option will appear only if `Bubble Annotation` method is selected*
+
+## Save As Default
+Saves the current settings as the default<br>
+Settings are saved in `MultilingualGH.xml`, you can find this file under `File`->`Special Folders`->`Settings Folder`<br>
+Your settings can be shared by sharing this file, you can also revert to default settings by deleting this file.
+
+## Reload Files
+Loads changes (add, delete, modify) to the files stored in `Documents\GHLanguage` (Mac users: `~/GHLanguage`).
+
+## Name Display Type
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/DisplayName.jpg)<br>
+There are 4 options for the **English** annotation
+* Full Name
+    * will always annotate using the full name of the component
+* Nickname
+    * will always annotate using the nickname of the component
+* Custom Name
+    * will ONLY annotate if there is a custom name set for the component
+* Custom w/ Full Name
+    * will annotate with custom name if there is one, else full name will be used
+* Custom w/ Nickname
+    * will annotate with custom name if there is one, else nickname will be used
 
 ## Default Exclusions
 By default, the following list of components are excluded from annotations:
-- Multilingual GH
+- MultilingualGH
 - Scribble
 - Panel
 - Value List
@@ -52,24 +59,21 @@ By default, the following list of components are excluded from annotations:
 - Sketch (always excluded regardless of settings)
 
 ## Custom Exclusions
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHuserExclusion.png)
-If you wish to include additional exclusions:
-* Component: input the exact English full name of those components as a list into `X` input
-* Menu: input exact English full name of those components into the `Define Exclusions` dialog and press `OK` to save them
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/CustomExclusion.jpg)<br>
+If you wish to include additional exclusions, input exact English full name of those components into the `Define Exclusions` dialog and close the dialog to save them
 
 each exclusion is one line in the input<br>
 **If there are components that share the same full name, but you only want to exclude one of them (ie: `Circle`), you can specify which one by adding the category right after the name (ex: `CircleParams`)*
 
-## Keep Annotation
-By default, when you disable MGH, the annotations are cleared. If you wish to disable MGH but keep the previously annotated annotations, enabled this option.<br>
-**Due to how `Text Label` methods works, `Keep Annotation` option is disabled when in `Text Label` method*
+## Annotation Language
+If there are JSON files that doesn't start with `UILang_` in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`), you'll see options in the drop down menu.<br>
+Simply click on the language you prefer to change the annotation language.
 
-## Translation Languages
-If translations files exists in `Documents\GHLanguage` folder, you should have additional language options in settings menu below all other settings<br>
-When a new language is selected, annotations will change accordingly.
+## Help...
+Create the `GHLanguage` folder then launch both this Wiki and the folder.<br>
+*You'll only see this option if there are no JSON files in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`)*
 
-The section below the languages will appear if you have translations files in `Documents\GHLanguage\Extras` folder. <br>
-These are plugin specific translations, and you can have multiple options from this section selected.<br>
-These options are only available if you have selected a non-English translation.
-
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
+## Additional Translations
+If there are JSON files in the folder `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), you'll additional options in the menu.<br>
+Simply toggle all the ones needed.
+*These translations will ONLY take effect if the translation language is not set to English*
