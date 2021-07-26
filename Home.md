@@ -25,3 +25,6 @@ There are 3 types of translation files:
     - Save them to `Documents\GHLanguage` (Mac users: `~/GHLanguage`), create this folder if it does not exist<br>
 
 **STARTING FROM VERSION 2, ALL TRANSLATION FILES MUST BE IN JSON FORMAT**
+
+When downloading JSON files, Mac users have to set format as `Page Source` and ensure extension ends in `.json`
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MacJSON.jpg)
