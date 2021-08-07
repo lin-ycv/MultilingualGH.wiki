@@ -26,5 +26,12 @@ There are 3 types of translation files:
 
 **STARTING FROM VERSION 2, ALL TRANSLATION FILES MUST BE IN JSON FORMAT**
 
-When downloading JSON files, Mac users have to set format as `Page Source` and ensure extension ends in `.json`
+### 翻譯檔下載
+1. Find the file you want
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/langs.png)
+2. Click "Raw"
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/raw.png)
+3. A) Right click "Save As"
+![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/WinJSON.jpg)
+B) When downloading JSON files, Mac users have to set format as `Page Source` and ensure extension ends in `.json`
 ![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MacJSON.jpg)
