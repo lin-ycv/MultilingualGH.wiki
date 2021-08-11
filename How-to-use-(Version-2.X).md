@@ -5,7 +5,8 @@ _Some options will appear/disappear dynamically depending on your settings._
 
 ## UI Language
 If there are JSON files starting with `UILang_` in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`), you'll see options in the drop down menu.<br>
-Simply click on the language you prefer to change the language of the MGH UI.
+Simply click on the language you prefer to change the language of the MGH UI.<br>
+[UI file download tutorial here.](https://github.com/v-xup6/MultilingualGH/wiki#translation-files)
 
 ## Display Method
 <img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmethod.png" width="60%" height="60%"><br>
@@ -72,7 +73,8 @@ Can be affected by `Name Display Type` settings.<br>
 
 ## Annotation Language
 If there are JSON files that doesn't start with `UILang_` in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`), you'll see options in the drop down menu.<br>
-Simply click on the language you prefer to change the annotation language.
+Simply click on the language you prefer to change the annotation language.<br>
+[Language file download tutorial here.](https://github.com/v-xup6/MultilingualGH/wiki#translation-files)
 
 ## Help...
 Create the `GHLanguage` folder then launch both this Wiki and the folder.<br>
@@ -81,4 +83,5 @@ Create the `GHLanguage` folder then launch both this Wiki and the folder.<br>
 ## Plugin Specific Translations
 If there are JSON files in the folder `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), you'll see additional options in the menu.<br>
 Simply toggle all the ones needed.<br>
+[Language file download tutorial here.](https://github.com/v-xup6/MultilingualGH/wiki#translation-files)<br>
 **These translations will ONLY take effect if the translation language is not set to English*
