@@ -1,6 +1,6 @@
 # For Older Version (1.X)
 ## Usage
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGH.png)
+![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/findMGH.png)
 There are two ways to access MultilingualGH, using a component or the menu at the top of grasshopper window:
 * The component is in the drop down menu of Params/Util (keyword search: MGH)
     * Right click on the component to configure the settings
@@ -12,13 +12,13 @@ There are two ways to access MultilingualGH, using a component or the menu at th
     * Menu is disabled when component is in use
     * If you want current settings as the default MGH settings for the future, click `Save As Default`
 
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
+![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/MGHmenu.png)
 
 **Any setting changes while MGH is not enabled will be queued for when it's enabled again*<br>
 **If you don't see MultilingualGH in the menu and the MGH component is red, chances are you have a non-translation/incorrectly-formatted file in the `Documents\GHLanguage` or `Documents\GHLanguage\Extras`folder*
 
 ## Annotation Methods
-<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmethod.png" width="60%" height="60%"><br>
+<img src="https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/MGHmethod.png" width="60%" height="60%"><br>
 There are two methods of annotation, Bubble and Text:
 * Bubble label
     * is persistent, will save and load with the document
@@ -43,7 +43,7 @@ By default, the following list of components are excluded from annotations:
 - Sketch (always excluded regardless of settings)
 
 ## Custom Exclusions
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHuserExclusion.png)
+![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/MGHuserExclusion.png)
 If you wish to include additional exclusions:
 * Component: input the exact English full name of those components as a list into `X` input
 * Menu: input exact English full name of those components into the `Define Exclusions` dialog and press `OK` to save them
@@ -63,4 +63,4 @@ The section below the languages will appear if you have translations files in `D
 These are plugin specific translations, and you can have multiple options from this section selected.<br>
 These options are only available if you have selected a non-English translation.
 
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmenu.png)
+![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/MGHmenu.png)
