@@ -1,15 +1,15 @@
 ## Usage
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/findMGHv2.jpg)<br>
+![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/findMGHv2.jpg)<br>
 MultilingualGH is accessed using the menu bar at the top of the Grasshopper window, click the version number to toggle the plugin on/off.<br>
 _Some options will appear/disappear dynamically depending on your settings._
 
 ## UI Language
 If there are JSON files starting with `UILang_` in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`), you'll see options in the drop down menu.<br>
 Simply click on the language you prefer to change the language of the MGH UI.<br>
-[UI file download tutorial here.](https://github.com/v-xup6/MultilingualGH/wiki#translation-files)
+[UI file download tutorial here.](https://github.com/lin-ycv/MultilingualGH/wiki#translation-files)
 
 ## Display Method
-<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/MGHmethod.png" width="60%" height="60%"><br>
+<img src="https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/MGHmethod.png" width="60%" height="60%"><br>
 There are two methods of annotation, Bubble and Text:
 * Bubble Annotation (left)
     * is persistent, will save and load with the document
@@ -35,7 +35,7 @@ Your settings can be shared by sharing this file, you can also revert to default
 Loads changes (add, delete, modify) to the files stored in `Documents\GHLanguage` (Mac users: `~/GHLanguage`).
 
 ## Name Display Type
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/DisplayName.jpg)<br>
+![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/DisplayName.jpg)<br>
 There are 4 options for the **English** annotation
 * Full Name
     * will always annotate using the full name of the component
@@ -60,13 +60,13 @@ By default, the following list of components are excluded from annotations:
 - Sketch (always excluded regardless of settings)
 
 ## Custom Exclusions
-![](https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/CustomExclusion.jpg)<br>
+![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/CustomExclusion.jpg)<br>
 If you wish to include additional exclusions, input exact English full name of those components into the `Define Exclusions` dialog and close the dialog to save them<br>
 Each exclusion is one line in the input<br>
 **If there are components that share the same full name, but you only want to exclude one of them (ie: `Circle`), you can specify which one by adding the category right after the name (ex: `CircleParams`)*
 
 ## Show English Below
-<img src="https://raw.githubusercontent.com/v-xup6/MultilingualGH/main/Docs/ShowEng.jpg" width="60%" height="60%"><br>
+<img src="https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/ShowEng.jpg" width="60%" height="60%"><br>
 Will show the English name in addition to the translation.<br>
 Can be affected by `Name Display Type` settings.<br>
 **You'll only see this option if the `Annotation Language` is NOT English*
@@ -74,7 +74,7 @@ Can be affected by `Name Display Type` settings.<br>
 ## Annotation Language
 If there are JSON files that doesn't start with `UILang_` in the folder `Documents\GHLanguage` (Mac users: `~/GHLanguage`), you'll see options in the drop down menu.<br>
 Simply click on the language you prefer to change the annotation language.<br>
-[Language file download tutorial here.](https://github.com/v-xup6/MultilingualGH/wiki#translation-files)
+[Language file download tutorial here.](https://github.com/lin-ycv/MultilingualGH/wiki#translation-files)
 
 ## Help...
 Create the `GHLanguage` folder then launch both this Wiki and the folder.<br>
@@ -83,5 +83,5 @@ Create the `GHLanguage` folder then launch both this Wiki and the folder.<br>
 ## Plugin Specific Translations
 If there are JSON files in the folder `Documents\GHLanguage\Extras` (Mac users: `~/GHLanguage/Extras`), you'll see additional options in the menu.<br>
 Simply toggle all the ones needed.<br>
-[Language file download tutorial here.](https://github.com/v-xup6/MultilingualGH/wiki#translation-files)<br>
+[Language file download tutorial here.](https://github.com/lin-ycv/MultilingualGH/wiki#translation-files)<br>
 **These translations will ONLY take effect if the translation language is not set to English*
