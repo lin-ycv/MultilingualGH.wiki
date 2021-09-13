@@ -1,6 +1,7 @@
 ## Usage
 ![](https://raw.githubusercontent.com/lin-ycv/MultilingualGH/main/Docs/findMGHv2.jpg)<br>
 MultilingualGH is accessed using the menu bar at the top of the Grasshopper window, click the version number to toggle the plugin on/off.<br>
+**Starting 2.0.3, MultilingualGH is now under `Display` option for a cleaner look; and toggling is done by clicking MultilingualGH**<br>
 _Some options will appear/disappear dynamically depending on your settings._
 
 ## UI Language
